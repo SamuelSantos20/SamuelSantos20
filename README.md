@@ -26,7 +26,8 @@
  | analista de dados. Transformo dados e ideias em soluções úteis.             |
  |                                                                             |
  | Trabalho com Java, Spring Boot, Python, SQL e BI.                           |
- | Sou formado em Análise e Desenvolvimento de Sistemas pela UniCarioca.       |
+ | Curso Análise e Desenvolvimento de Sistemas na UniCarioca.                  |
+ | Previsão de conclusão: 2028.                                                |
  | -@SamuelSantos20                                                            |
  |                                                                             |
  '-----------------------------------------------------------------------------'
